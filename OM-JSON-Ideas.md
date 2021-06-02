@@ -31,7 +31,7 @@ In the core schema, associations with other classes can be implemented using xli
 
 In this example, the proximate feature of interest is a sampling point provided as inline GeoJSON, which itself references the sampled feature.
 
-*Note that the sampled feature can reference a feature on another service (here an OGC feature API endpoint). This is one of the strength of using xlink rather than relying strictly on an API specific linking mechanism.*
+*Note that the sampled feature property can reference a feature in another service (here an OGC feature API endpoint). This is one of the strength of using xlink rather than relying strictly on an API specific linking mechanism.*
 
 ```json
 {
