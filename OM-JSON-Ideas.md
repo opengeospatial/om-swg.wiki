@@ -87,14 +87,8 @@ Below is an example of an observation collection that defines common properties.
         }
     },
     "ultimateFeatureOfInterest": {
-        "type": "Feature",
-        "geometry": {
-            "type": "LineString",
-            "coordinates": [[1,1],[2,2],...]
-        },
-        "properties": {
-            "name": "Allen Creek"
-        }
+        "title": "Allen Creek",
+        "href": "http://myfeatureapi.org/collections/45/items/4788"
     },
     "observedProperties": [
         {
