@@ -59,7 +59,7 @@ In this example, the proximate feature of interest is a sampling point provided 
 
 ## Observation attached to a parent collection
 
-Below is an example of an observation collection that defines common properties.
+Below is an example of an observation collection that defines common observation characteristics.
 
 ```json
 {
