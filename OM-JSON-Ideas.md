@@ -146,9 +146,9 @@ And the associated observation instance:
         
     "proximateFeatureOfInterest": {
         "title": "Bore Hole #312",
-        "href": "http://example.org/sta/v1.0/FeaturesOfInterest/558965"
+        "href": "http://example.org/sta/v1.0/FeaturesOfInterest(558965)"
     },
-    "proximateFeatureOfInterest@iot.navigationLink": "http://example.org/sta/v1.0/FeaturesOfInterest/558965",
+    "proximateFeatureOfInterest@iot.navigationLink": "http://example.org/sta/v1.0/FeaturesOfInterest(558965)",
 
 
     "phenomenonTime": "2014-03-01T13:00:00Z",
