@@ -29,13 +29,15 @@ In the core schema, associations with other classes can be implemented using xli
 
 ## Standalone observations with inline content
 
-In this example, the proximate feature of interest is a sampling point provided as inline GeoJSON. It itself references the sampled feature.
+In this example, the proximate feature of interest is a sampling point provided as inline GeoJSON, which itself references the sampled feature.
+
+*Note that the sampled feature can reference a feature on another service (here an OGC feature API endpoint). This is one of the strength of using xlink rather than relying strictly on an API specific linking mechanism.*
 
 ```json
 {
     "observer": {
         "title": "Water Gage",
-        "href": "http://myapi/observers/47889225"
+        "href": "http://myapi.org/observers/47889225"
     },
     "proximateFeatureOfInterest": {
         "type": "Feature",
@@ -47,7 +49,7 @@ In this example, the proximate feature of interest is a sampling point provided 
             "name": "USGS Site #02339455",
             "sampledFeature": {
                 "title": "Allen Creek",
-                "href": ""
+                "href": "http://myfeatureapi.org/collections/45/items/4788"
             }
         }
     },
@@ -59,8 +61,6 @@ In this example, the proximate feature of interest is a sampling point provided 
 
 Below is an example of an observation collection that defines common properties.
 
-Note that the sampled feature can reference a feature on another service (here an OGC feature API endpoint). This is one of the strength of using xlink rather than relying strictly on an API specific linking mechanism.
-
 ```json
 {
     "name": "Observations at Site 02339455",
@@ -69,7 +69,7 @@ Note that the sampled feature can reference a feature on another service (here a
         "type": "Feature",
         "properties": {
             "name": "Water Gage",
-            "href": "http://myapi/observers/47889225"
+            "href": "http://myapi.org/observers/47889225"
         }
     },
     "proximateFeatureOfInterest": {
@@ -82,7 +82,7 @@ Note that the sampled feature can reference a feature on another service (here a
             "name": "USGS Site #02339455",
             "sampledFeature": {
                 "title": "Allen Creek",
-                "href": "http://myfeatureapi/collections/45/items/4788"
+                "href": "http://myfeatureapi.org/collections/45/items/4788"
             }
         }
     },
