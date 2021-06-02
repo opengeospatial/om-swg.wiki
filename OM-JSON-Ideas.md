@@ -57,7 +57,7 @@ In this example, the proximate feature of interest is a sampling point provided 
 }
 ```
 
-## Observation linked to a parent collection
+## Observation attached to a parent collection
 
 Below is an example of an observation collection that defines common properties.
 
@@ -136,7 +136,7 @@ The collection:
 {
 
 }
-
+```
 
 And the associated observation instance:
 
