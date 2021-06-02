@@ -8,11 +8,11 @@ In the core schema, associations with other classes can be implemented using xli
 {
     "observer": {
         "title": "Water Gage",
-        "href": "http://myapi/observers/47889225"
+        "href": "http://myapi.org/observers/47889225"
     },
     "proximateFeatureOfInterest": {
         "title": "USGS Site #02339455",
-        "href": "http://myapi/samplingFeatures/558965"
+        "href": "http://myapi.org/samplingFeatures/558965"
     },
     "observedProperty": {
         "title": "Discharge",
@@ -109,7 +109,7 @@ An observation instance attached to the above collection would be encoded as sho
 {
     "collection": {
         "title": "Observations at Site 02339455",
-        "href": "http://myapi/obsCollections/425"
+        "href": "http://myapi.org/obsCollections/425"
     },
     "phenomenonTime": "2014-03-01T13:00:00Z",
     "resultTime": "2014-03-01T13:00:00Z",
