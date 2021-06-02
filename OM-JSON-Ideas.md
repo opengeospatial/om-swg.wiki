@@ -1,0 +1,164 @@
+# Core JSON Schema
+
+## Standalone observation with references
+
+In the core schema, associations with other classes can be implemented using xlink properties.
+
+```json
+{
+    "observer": {
+        "title": "Water Gage",
+        "href": "http://myapi/observers/47889225"
+    },
+    "proximateFeatureOfInterest": {
+        "title": "USGS Site #02339455",
+        "href": "http://myapi/samplingFeatures/558965"
+    },
+    "observedProperty": {
+        "title": "Discharge",
+        "href": "http://usgs.gov/def/parameters/Discharge"
+    },
+    "phenomenonTime": "2014-03-01T13:00:00Z",
+    "resultTime": "2014-03-01T13:00:00Z",
+    "result": {
+        "uom": "m3/s",
+        "value": 10.3
+    }
+}
+```
+
+## Standalone observations with inline content
+
+In this example, the proximate feature of interest is a sampling point provided as inline GeoJSON. It itself references the sampled feature.
+
+```json
+{
+    "observer": {
+        "title": "Water Gage",
+        "href": "http://myapi/observers/47889225"
+    },
+    "proximateFeatureOfInterest": {
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [43.15892, 2.51478]
+        },
+        "properties": {
+            "name": "USGS Site #02339455",
+            "sampledFeature": {
+                "title": "Allen Creek",
+                "href": ""
+            }
+        }
+    },
+    ...
+}
+```
+
+## Observation linked to a parent collection
+
+Below is an example of an observation collection that defines common properties.
+
+Note that the sampled feature can reference a feature on another service (here an OGC feature API endpoint). This is one of the strength of using xlink rather than relying strictly on an API specific linking mechanism.
+
+```json
+{
+    "name": "Observations at Site 02339455",
+    "description": "Water observations collected at USGS site #02339455",
+    "observer": {
+        "type": "Feature",
+        "properties": {
+            "name": "Water Gage",
+            "href": "http://myapi/observers/47889225"
+        }
+    },
+    "proximateFeatureOfInterest": {
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [1.5, 1.5]
+        },
+        "properties": {
+            "name": "USGS Site #02339455",
+            "sampledFeature": {
+                "title": "Allen Creek",
+                "href": "http://myfeatureapi/collections/45/items/4788"
+            }
+        }
+    },
+    "ultimateFeatureOfInterest": {
+        "type": "Feature",
+        "geometry": {
+            "type": "LineString",
+            "coordinates": [[1,1],[2,2],...]
+        },
+        "properties": {
+            "name": "Allen Creek"
+        }
+    },
+    "observedProperties": [
+        {
+            "title": "GageHeight",
+            "href": "http://usgs.gov/def/parameters/GageHeight"
+        },
+        {
+            "title": "Discharge",
+            "href": "http://usgs.gov/def/parameters/Discharge"
+        }
+    ]
+}
+```
+
+An observation instance attached to the above collection would be encoded as shown below:
+
+```json
+{
+    "collection": {
+        "title": "Observations at Site 02339455",
+        "href": "http://myapi/obsCollections/425"
+    },
+    "phenomenonTime": "2014-03-01T13:00:00Z",
+    "resultTime": "2014-03-01T13:00:00Z",
+    "result": {
+        "uom": "m3/s",
+        "value": 10.3
+    }
+}
+```
+
+
+# SensorThings Profile
+
+Associations to resources stored by SensorThings API can be provided using `navigationLinks`. Can it also be used to point to a separate SensorThings server?
+
+Associations to external resources can be provided using xlink properties.
+
+The following examples assume SensorThings `Datastream` resource will be replaced by the `ObservationCollection` resource in v2:
+
+
+The collection:
+
+```json
+{
+
+}
+
+
+And the associated observation instance:
+
+```json
+{
+    "collection@iot.navigationLink": "",
+        
+    "proximateFeatureOfInterest": {
+        "title": "Bore Hole #312",
+        "href": "http://example.org/sta/v1.0/FeaturesOfInterest/558965"
+    },
+    "proximateFeatureOfInterest@iot.navigationLink": "http://example.org/sta/v1.0/FeaturesOfInterest/558965",
+
+
+    "phenomenonTime": "2014-03-01T13:00:00Z",
+    "resultTime": "2014-03-01T13:00:00Z",
+    "result": 10.3
+}
+```
