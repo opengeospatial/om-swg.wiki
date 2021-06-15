@@ -1,4 +1,7 @@
 # Core JSON Schema
+## Brainstorming from June 2021 TC
+
+https://miro.com/app/board/o9J_l_YiKZY=/
 
 ## Standalone observation with references
 
