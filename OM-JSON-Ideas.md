@@ -38,7 +38,7 @@ This example is a meteorological air temperature measure. Also featuring "@conte
 
 *Note 2*: The temporal values are consistently encoded in the style proposed by FG-JSON at [Encoding a temporal extent](https://github.com/opengeospatial/ogc-feat-geo-json/blob/main/proposals/temporal-extent.adoc). The phenomenonTime is chosen as the value of the ```when``` property here
 
-*Note 3*: The geometry of the ultimateFeatureOfInterest (only referred here) as the Observation geometry.
+*Note 3*: The geometry of the ultimateFeatureOfInterest (only referred here) as the Observation feature ```geometry```. As this is a valif GeoJSON geometry in this case, the property ```where``` has value ```null``` as proposed in FG-JSON at [Encoding a temporal geometry](https://github.com/opengeospatial/ogc-feat-geo-json/blob/main/proposals/spatial-geometry.adoc)
   
 ```json
 {
@@ -51,6 +51,7 @@ This example is a meteorological air temperature measure. Also featuring "@conte
             60.20307
         ]
     },
+    "where": null,
     "when": {
         "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ] 
     },
