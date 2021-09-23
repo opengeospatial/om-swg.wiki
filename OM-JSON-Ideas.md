@@ -30,6 +30,94 @@ In the core schema, associations with other classes can be implemented using xli
 }
 ```
 
+## A complete example of a Measure Observation with FG-JSON SWG proposals adapted
+
+This example is a meteorological air temperature measure. Also featuring "@context" links to JSON-LD contexts at various levels: some are based on a spec (FG-JSON Feature or OMS-JSON Observation or OMS-JSON result of type Measure), some specific to the application domain or data provider (parameters, result quality). The actual JSON-LD contexts not yet drafted, the links point to nothing.
+
+*Note 1*: The ```parameter``` property is created as a "hash" by the NamedValue name rather than an array of ```name``` and ```value``` pairs, as the names are required to be unique by the spec.
+
+*Note 2*: The temporal values are consistently encoded in the style proposed by FG-JSON at [Encoding a temporal extent](https://github.com/opengeospatial/ogc-feat-geo-json/blob/main/proposals/temporal-extent.adoc). The phenomenonTime is chosen as the value of the ```when``` property here
+
+*Note 3*: The geometry of the ultimateFeatureOfInterest (only referred here) as the Observation geometry.
+  
+```json
+{
+    "type": "Feature",
+    "id": "f-1",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            24.96131,
+            60.20307
+        ]
+    },
+    "when": {
+        "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ] 
+    },
+    "@context": "http://schemas.opengis.net/fg-json/ld-context/feature.json",
+    "properties": {
+        "@context": "http://schemas.opengis.net/oms/ld-context/observation.json",
+        "featureType": "Observation",
+        "observationType": [
+            {
+                "title": "Measurement",
+                "href": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement"
+            }
+        ],
+        "parameter": {
+            "@context": "https://foo.bar.org/observationapi/parameter/ld-context/met-surface-observations.json",
+            "slidingAveragingTimeSeconds": 10,
+            "sampleRatePerMinute": 60
+        },
+        "phenomenonTime": {
+            "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ]
+        },
+        "resultTime": {
+            "instant": "2017-08-17T12:01:25Z"
+        },
+        "resultQuality": {
+            "@context": "https://foo.bar.org/observationapi/qc/ld-context/met-surface-observations.json",
+            "what-ever-QC-flag": "pass"
+        },
+        "validTime": {
+            "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T15:00:00Z" ]
+        },
+        "observingProcedure": {
+            "href": "https://foo.bar.org/observationapi/procedures/met-surface-observations",
+            "title": "Meteorological surface observations"
+        },
+        "observedProperty": {
+            "href": "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/",
+            "title": "Air temperature"
+        },
+        "observer": {
+            "href": "https://foo.bar.org/observationapi/sensors/aws310",
+            "title" :"Vaisala AWS310"
+        },
+        "host": {
+            "href": "https://foo.bar.org/observationapi/features/collections/stations/item/123345",
+            "title": "Helsinki Kumpula weather observation station"
+        },
+        "ultimateFeatureOfInterest": {
+            "href": "http://sws.geonames.org/843429/about.rdf",
+            "title": "Helsinki Kumpula"
+        },
+        "proximateFeatureOfInterest": {
+            "href": "https://foo.bar.org/observationapi/features/collections/samples/item/123345",
+            "title": "SpatialSample of air bubble with diameter of 10m around the Helsinki Kumpula weather observation station centered at 10m height above the ground"
+        },
+        "result": {
+            "@context": "http://schemas.opengis.net/oms/ld-context/result/measure.json",
+            "unitOfMeasure": {
+                "href": "http://www.opengis.net/def/uom/UCUM/degC",
+                "title": "Degree Celsius"
+            },
+            "value": 10.1
+        }
+    }
+}
+```
+
 ## Standalone observations with inline content
 
 In this example, the proximate feature of interest is a sampling point provided as inline GeoJSON, which itself references the sampled feature.
