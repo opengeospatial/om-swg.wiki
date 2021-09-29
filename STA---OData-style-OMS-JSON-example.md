@@ -36,51 +36,70 @@ Navigationlinks are by default hidden for expanded entities, but they can be exp
 `GET …/vx.y/Observations(1)?$expand=ProximateFeatureOfInterest,UltimateFeatureOfInterest,ObservingProcedure,ObservableProperty,Observer,Host`
 ```JSON
 {
-  "@ID": 1,
-  "identifier": "obs001",
-  "name": "A measurement of waterflow in the Rhine river",
-  "description": "",
-  "observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
-  "parameters": {},
-  "phenomenonTime": "2017-08-17T12:00:00Z/2017-08-17T12:00:00Z",
-  "resultTime": "2017-08-17T12:05:00Z",
-  "resultQuality": "raw sensor measurement",
-  "result": 2.73,
-  "unit": "liters per second",
-  "metadata": "Some Data that is very meta",
-  "Host": {
-    "@ID": 5,
-    "identifier": "https://iddata.eaufrance.fr/id/HydroStation/A060005050",
-    "name": "Le Rhin en Allemagne [Kehl Kronenhof]",
-    "description": "The station located on the Bridge between Strasbourg and Kehl",
-    "link": "https://city.country/environment/hosts/host001.html",
-    "location": { "GeoJSON": "here" }
-  },
-  "ObservableProperty": {
-  },
-  "ObservingProcedure": {
-  },
-  "Observer": {
-    "@ID": 55,
-    "identifier": "observer001",
-    "name": "ACME River flow Sensor 001",
-    "description": "A really smooth sensor",
-    "link": "https://acme.example/acme_no2_001.html",
-    "location": { "GeoJSON": "here" }
-  },
-  "ProximateFeatureOfInterest": {
-  },
-  "Sample": {
-    "@ID": 55,
-    "identifier": "sample001",
-    "name": "",
-    "description": "",
-    "sampleType": "http://www.opengis.net/def/sample-type/OGC/0/by-geometry-type/point",
-    "parameters": {},
-    "shape": { "GeoJSON": "here" },
-    "metadata": ""
-  },
-  "UltimateFeatureOfInterest": {
-  }
+	"@ID": 1,
+	"identifier": "obs001",
+	"name": "A measurement of waterflow in the Rhine river",
+	"description": "",
+	"observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
+	"parameters": {},
+	"phenomenonTime": "2017-08-17T12:00:00Z/2017-08-17T12:00:00Z",
+	"resultTime": "2017-08-17T12:05:00Z",
+	"resultQuality": "raw sensor measurement",
+	"result": 2.73,
+	"unit": "liters per second",
+	"metadata": "Some Data that is very meta",
+	"Host": {
+		"@ID": 5,
+		"identifier": "https://iddata.eaufrance.fr/id/HydroStation/A060005050",
+		"name": "Le Rhin en Allemagne [Kehl Kronenhof]",
+		"description": "The station located on the Bridge between Strasbourg and Kehl",
+		"link": "https://city.country/environment/hosts/host001.html",
+		"location": {
+			"GeoJSON": "here"
+		}
+	},
+	"ObservableProperty": {
+		"@ID": 55,
+		"identifier": "obsProp1",
+		"name": "river flow",
+		"description": "water flow in the river",
+		"link": "https://foo.net/id/obsProp"
+	},
+	"ObservingProcedure": {
+		"@ID": 55,
+		"identifier": "obsProc1",
+		"name": "stream gage",
+		"description": "automated stream gage",
+		"link": "https://foo.net/id/Proc/1"
+	},
+	"Observer": {
+		"@ID": 55,
+		"identifier": "observer001",
+		"name": "ACME River flow Sensor 001",
+		"description": "A really smooth sensor",
+		"link": "https://acme.example/acme_no2_001.html",
+		"location": {
+			"GeoJSON": "here"
+		}
+	},
+	"ProximateFeatureOfInterest": null,
+	"Sample": {
+		"@ID": 55,
+		"identifier": "sample001",
+		"name": "",
+		"description": "",
+		"sampleType": "http://www.opengis.net/def/sample-type/OGC/0/by-geometry-type/point",
+		"parameters": {},
+		"shape": {
+			"GeoJSON": "here"
+		},
+		"metadata": ""
+	},
+	"UltimateFeatureOfInterest": {
+		"@ID": 55,
+		"identifier": "https://iddata.eaufrance.fr/id/Watercourse/A---0000",
+		"name": "the Rhine in France",
+		"description": "https://iddata.eaufrance.fr/id/Watercourse/A---0000?f=application%2Fgeo%2Bjson"
+	}
 }
 ```
