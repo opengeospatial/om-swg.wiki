@@ -75,7 +75,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
         "result": {
             "unitOfMeasure": {
                 "href": "http://qudt.org/vocab/unit/L-PER-SEC",
-                "title": "L.s-1"
+                "title": "Litre Per Second"
             },
             "value": 2.73
         }
