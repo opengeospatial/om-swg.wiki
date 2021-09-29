@@ -11,6 +11,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     },
     "where": null,
     "properties": {
+      "featureType": "Observer",
       "name": ["ACME River flow Sensor 001"],
       "description": "A really smooth sensor",
       "link": ["https://acme.example/acme_no2_001.html"]
@@ -26,10 +27,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     "id": "obs001",
     "geometry": {
         "type": "Point",
-        "coordinates": [
-            24.96131,
-            60.20307
-        ]
+        "coordinates": []
     },
     "where": null,
     "when": {
@@ -43,55 +41,43 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
                 "href": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement"
             }
         ],
-        "parameter": {
-            "@context": "https://foo.bar.org/observationapi/parameter/ld-context/met-surface-observations.json",
-            "slidingAveragingTimeSeconds": 10,
-            "sampleRatePerMinute": 60
-        },
         "phenomenonTime": {
             "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ]
         },
         "resultTime": {
             "instant": "2017-08-17T12:01:25Z"
         },
-        "resultQuality": {
-            "@context": "https://foo.bar.org/observationapi/qc/ld-context/met-surface-observations.json",
-            "what-ever-QC-flag": "pass"
-        },
-        "validTime": {
-            "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T15:00:00Z" ]
-        },
+        "resultQuality": "raw sensor measurement",
         "observingProcedure": {
-            "href": "https://foo.bar.org/observationapi/procedures/met-surface-observations",
-            "title": "Meteorological surface observations"
+            "href": "obsProc1",
+            "title": "stream gage"
         },
         "observedProperty": {
-            "href": "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/",
-            "title": "Air temperature"
+            "href": "obsProp1",
+            "title": "stream flow"
         },
         "observer": {
-            "href": "https://foo.bar.org/observationapi/sensors/aws310",
-            "title" :"Vaisala AWS310"
+            "href": "observer001",
+            "title" :"ACME River flow Sensor 001"
         },
         "host": {
-            "href": "https://foo.bar.org/observationapi/features/collections/stations/item/123345",
-            "title": "Helsinki Kumpula weather observation station"
+            "href": "A060005050",
+            "title": "Le Rhin en Allemagne [Kehl Kronenhof]"
         },
         "ultimateFeatureOfInterest": {
-            "href": "http://sws.geonames.org/843429/about.rdf",
-            "title": "Helsinki Kumpula"
+            "href": "A---0000",
+            "title": "the Rhine in France"
         },
         "proximateFeatureOfInterest": {
-            "href": "https://foo.bar.org/observationapi/features/collections/samples/item/123345",
-            "title": "SpatialSample of air bubble with diameter of 10m around the Helsinki Kumpula weather observation station centered at 10m height above the ground"
+            "href": "sample001",
+            "title": "Point sample around Le Rhin en Allemagne [Kehl Kronenhof]"
         },
         "result": {
-            "@context": "http://schemas.opengis.net/oms/ld-context/result/measure.json",
             "unitOfMeasure": {
-                "href": "http://www.opengis.net/def/uom/UCUM/degC",
-                "title": "Degree Celsius"
+                "href": "http://qudt.org/vocab/unit/L-PER-SEC",
+                "title": "L.s-1"
             },
-            "value": 10.1
+            "value": 2.73
         }
     }
 }
