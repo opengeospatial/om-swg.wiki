@@ -33,13 +33,15 @@ OData / SensorThings can nest entities
 
 Navigationlinks are by default hidden for expanded entities, but they can be expanded further.
 
-`GET …/vx.y/Observations(1)?$expand=
+```
+GET …/vx.y/Observations(1)?$expand=
 	ProximateFeatureOfInterest,
 	UltimateFeatureOfInterest,
 	ObservingProcedure,
 	ObservableProperty,
 	Observer,
-	Host`
+	Host
+```
 ```JSON
 {
 	"@ID": 1,
