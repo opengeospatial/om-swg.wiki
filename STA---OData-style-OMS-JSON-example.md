@@ -17,7 +17,7 @@ OData / SensorThings can nest entities
   "resultTime": "2017-08-17T12:05:00Z",
   "resultQuality": "raw sensor measurement",
   "result": 2.73,
-  "unit": "liters per second",
+  "unit": "L/s",
   "metadata": "Some Data that is very meta",
   "Host": "Observations('obs001')/Host",
   "ObservableProperty": "Observations('obs001')/ObservableProperty",
@@ -52,7 +52,7 @@ Navigationlinks are by default hidden for expanded entities, but they can be exp
 	"resultTime": "2017-08-17T12:05:00Z",
 	"resultQuality": "raw sensor measurement",
 	"result": 2.73,
-	"unit": "liters per second",
+	"unit": "L/s",
 	"metadata": "Some Data that is very meta",
 	"Host": {
 		"@ID": 5,
@@ -139,9 +139,9 @@ GET …/vx.y/Observations(1)?$expand=
 		"description": "",
 		"observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
 		"unit": {
-			"name": "liters per second",
+			"name": "liter per second",
 			"symbol": "L/s",
-			"link": "http://example.org/litre_per_second"
+			"link": "http://qudt.org/vocab/unit/L-PER-SEC"
 		},
 		"metadata": "Some Data that is very meta",
 		"Host": {
