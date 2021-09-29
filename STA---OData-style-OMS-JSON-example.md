@@ -222,7 +222,7 @@ GET …/vx.y/ObservationCollection(1)?$expand=
 	"description": "",
 	"observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
 	"unit": {
-		"name": "liters per second",
+		"name": "Litre per second",
 		"symbol": "L/s",
 		"link": "http://example.org/litre_per_second"
 	},
