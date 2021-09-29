@@ -7,10 +7,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     "id": "observer001",
     "geometry": {
         "type": "Point",
-        "coordinates": [
-            24.96131,
-            60.20307
-        ]
+        "coordinates": []
     },
     "where": null,
     "properties": {
