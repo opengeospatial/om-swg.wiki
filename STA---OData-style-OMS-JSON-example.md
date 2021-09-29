@@ -107,7 +107,17 @@ Navigationlinks are by default hidden for expanded entities, but they can be exp
 ## With ObservationCollection
 
 Most likely the Observations would be in a Collection (Datastream) with common properties.
-`GET …/vx.y/Observations(1)?$expand=ObservationCollection($expand=ProximateFeatureOfInterest,UltimateFeatureOfInterest,ObservingProcedure,ObservableProperty,Observer,Host)`
+```
+GET …/vx.y/Observations(1)?$expand=
+	ObservationCollection($expand=
+		ProximateFeatureOfInterest,
+		UltimateFeatureOfInterest,
+		ObservingProcedure,
+		ObservableProperty,
+		Observer,
+		Host
+	)
+```
 ```JSON
 {
 	"@ID": 1,
@@ -121,7 +131,11 @@ Most likely the Observations would be in a Collection (Datastream) with common p
 		"name": "A measurement of waterflow in the Rhine river",
 		"description": "",
 		"observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
-		"unit": "liters per second",
+		"unit": {
+			"name": "liters per second",
+			"symbol": "L/s",
+			"link": "http://example.org/litre_per_second"
+		},
 		"metadata": "Some Data that is very meta",
 		"Host": {
 			"@ID": 5,
