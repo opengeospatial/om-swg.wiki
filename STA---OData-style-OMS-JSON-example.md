@@ -4,9 +4,10 @@ OData / SensorThings can nest entities
 
 ## Plain Observation
 
-`GET …/vx.y/Observations('obs001')`
-```
+`GET …/vx.y/Observations(1)`
+```JSON
 {
+  "@ID": 1,
   "identifier": "obs001",
   "name": "A measurement of waterflow in the Rhine river",
   "description": "",
@@ -18,36 +19,68 @@ OData / SensorThings can nest entities
   "result": 2.73,
   "unit": "liters per second",
   "metadata": "Some Data that is very meta",
-  "ProximateFeatureOfInterest: Observations('obs001')/ProximateFeatureOfInterest
-  "UltimateFeatureOfInterest: Observations('obs001')/UltimateFeatureOfInterest
-  "ObservingProcedure: Observations('obs001')/ObservingProcedure
-  "ObservableProperty: Observations('obs001')/ObservableProperty
-  "Observer: Observations('obs001')/Observer
-  "Host: Observations('obs001')/Host
+  "Host": "Observations('obs001')/Host",
+  "ObservableProperty": "Observations('obs001')/ObservableProperty",
+  "Observer": "Observations('obs001')/Observer",
+  "ObservingProcedure": "Observations('obs001')/ObservingProcedure",
+  "ProximateFeatureOfInterest": "Observations('obs001')/ProximateFeatureOfInterest",
+  "Sample": "Observations('obs001')/Sample",
+  "UltimateFeatureOfInterest": "Observations('obs001')/UltimateFeatureOfInterest"
 }
 ```
 
 ## Expanded Observation
 
-`GET …/vx.y/Observations('obs001')?$expand=ProximateFeatureOfInterest,UltimateFeatureOfInterest,ObservingProcedure,ObservableProperty,Observer,Host`
-```
+Navigationlinks are by default hidden for expanded entities, but they can be expanded further.
+
+`GET …/vx.y/Observations(1)?$expand=ProximateFeatureOfInterest,UltimateFeatureOfInterest,ObservingProcedure,ObservableProperty,Observer,Host`
+```JSON
 {
-  "identifier": obs001
-  "name": A measurement of waterflow in the Rhine river
-  "description"
-  "observationType": http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement
-  "parameter"
-  "phenomenonTime": interval: [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ]
-  "resultTime": "2017-08-17T12:05:00Z"
-  "resultQuality" : raw sensor measurement
+  "@ID": 1,
+  "identifier": "obs001",
+  "name": "A measurement of waterflow in the Rhine river",
+  "description": "",
+  "observationType": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement",
+  "parameters": {},
+  "phenomenonTime": "2017-08-17T12:00:00Z/2017-08-17T12:00:00Z",
+  "resultTime": "2017-08-17T12:05:00Z",
+  "resultQuality": "raw sensor measurement",
   "result": 2.73,
   "unit": "liters per second",
   "metadata": "Some Data that is very meta",
-  "ProximateFeatureOfInterest: {},
-  "UltimateFeatureOfInterest: {},
-  "ObservingProcedure: {},
-  "ObservableProperty: {},
-  "Observer: {},
-  "Host: {},
+  "Host": {
+    "@ID": 5,
+    "identifier": "https://iddata.eaufrance.fr/id/HydroStation/A060005050",
+    "name": "Le Rhin en Allemagne [Kehl Kronenhof]",
+    "description": "The station located on the Bridge between Strasbourg and Kehl",
+    "link": "https://city.country/environment/hosts/host001.html",
+    "location": { "GeoJSON": "here" }
+  },
+  "ObservableProperty": {
+  },
+  "ObservingProcedure": {
+  },
+  "Observer": {
+    "@ID": 55,
+    "identifier": "observer001",
+    "name": "ACME River flow Sensor 001",
+    "description": "A really smooth sensor",
+    "link": "https://acme.example/acme_no2_001.html",
+    "location": { "GeoJSON": "here" }
+  },
+  "ProximateFeatureOfInterest": {
+  },
+  "Sample": {
+    "@ID": 55,
+    "identifier": "sample001",
+    "name": "",
+    "description": "",
+    "sampleType": "http://www.opengis.net/def/sample-type/OGC/0/by-geometry-type/point",
+    "parameters": {},
+    "shape": { "GeoJSON": "here" },
+    "metadata": ""
+  },
+  "UltimateFeatureOfInterest": {
+  }
 }
 ```
