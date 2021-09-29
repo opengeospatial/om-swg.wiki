@@ -19,13 +19,13 @@ OData / SensorThings can nest entities
   "result": 2.73,
   "unit": "L/s",
   "metadata": "Some Data that is very meta",
-  "Host": "Observations('obs001')/Host",
-  "ObservableProperty": "Observations('obs001')/ObservableProperty",
-  "Observer": "Observations('obs001')/Observer",
-  "ObservingProcedure": "Observations('obs001')/ObservingProcedure",
-  "ProximateFeatureOfInterest": "Observations('obs001')/ProximateFeatureOfInterest",
-  "Sample": "Observations('obs001')/Sample",
-  "UltimateFeatureOfInterest": "Observations('obs001')/UltimateFeatureOfInterest"
+  "Host@navigationLink": "Observations(1)/Host",
+  "ObservableProperty@navigationLink": "Observations(1)/ObservableProperty",
+  "Observer@navigationLink": "Observations(1)/Observer",
+  "ObservingProcedure@navigationLink": "Observations(1)/ObservingProcedure",
+  "ProximateFeatureOfInterest@navigationLink": "Observations(1)/ProximateFeatureOfInterest",
+  "Sample@navigationLink": "Observations(1)/Sample",
+  "UltimateFeatureOfInterest@navigationLink": "Observations(1)/UltimateFeatureOfInterest"
 }
 ```
 
@@ -224,7 +224,7 @@ GET …/vx.y/ObservationCollection(1)?$expand=
 	"unit": {
 		"name": "Litre per second",
 		"symbol": "L/s",
-		"link": "http://example.org/litre_per_second"
+		"http://qudt.org/vocab/unit/L-PER-SEC"
 	},
 	"metadata": "Some Data that is very meta",
 	"Host": {
