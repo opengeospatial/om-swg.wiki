@@ -11,7 +11,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     },
     "where": null,
     "properties": {
-      "name": "ACME River flow Sensor 001",
+      "name": ["ACME River flow Sensor 001"],
       "description": "A really smooth sensor",
       "link": ["https://acme.example/acme_no2_001.html"]
     }
