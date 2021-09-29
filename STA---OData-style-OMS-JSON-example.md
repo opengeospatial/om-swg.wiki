@@ -106,7 +106,7 @@ Navigationlinks are by default hidden for expanded entities, but they can be exp
 
 ## With ObservationCollection
 
-Most likely the Observations would be in a Collection (Datastream) with common properties.
+Most likely the Observations would be in a Collection (Datastream) with common properties. Units are likely to have more than just a name.
 ```
 GET …/vx.y/Observations(1)?$expand=
 	ObservationCollection($expand=
