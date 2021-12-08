@@ -12,7 +12,7 @@ Conforms to:
 
 **Requirement 1**:
 
-The Observer object defined by the [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem SHALL be encoded as an extended GeoJSON Feature as specified in the [OGC FG-JSON] Standard, including a ```featureType``` member with the fixed value ```[oms-json:Observer]```.
+The Observer object defined by the [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem SHALL be encoded as an extended GeoJSON Feature as specified in the [OGC FG-JSON] Standard, including a ```featureType``` member with value ```[oms-json:Observer]```.
 
 **Requirement 2**:
 
