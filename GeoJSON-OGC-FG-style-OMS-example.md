@@ -74,8 +74,8 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
        }
     ],
     "type": "Feature",
-    "@type": [ "Observer", "Feature" ],
     "featureType": "[oms-json:Observer]",
+    "@type": [ "Observer", "Feature" ],
     "id": "https://acme.example/oms/observers/observer001",
     "@id": "https://acme.example/oms/observers/observer001",
     "geometry": {
