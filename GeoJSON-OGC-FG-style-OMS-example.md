@@ -1,6 +1,29 @@
 https://miro.com/app/board/o9J_ltk1Z7Q=/
 
 ## Observer
+
+
+```
+### Requirements class Observer
+
+Conforms to:
+* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
+* [OGC FG-JSON] Standard Requirements Class "feature types"
+* [OGC FG-JSON] Standard Requirements Class "spatial geometry"
+* [OGC FG-JSON] Standard Requirements Class "coordinate reference system"
+
+**Requirement 1**:
+
+If an additional resource describing the Observer in further detail is made available, it SHALL be provided using the the ```link``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/link-sem```. The ```link``` attribute SHALL be implemented using the an [OGC API Link Object] with relation ```alternate``` included in the ```links``` member JSON array.
+
+
+**Requirement 2**:
+
+If the spatial location of Observer is made available, it SHALL be provided using the ```location``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/location-sem```. The ```location``` attribute SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
+1. If the geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84 as specified in the [GeoJSON] standard, it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
+2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] standard. There SHALL additionally be a ```geometry``` member, either with a valid GeoJSON geometry value representing an approximation of the ```location``` geometry in the coordinate reference system WGS84, or with the value ```null``` if such approximation is not made available.
+
+Example:
 ```json
 {
     "type": "Feature",
@@ -46,26 +69,6 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
       "description": "A really smooth sensor"
     }
 }
-```
-### Requirements class Observer
-
-Conforms to:
-* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
-* [OGC FG-JSON] Standard Requirements Class "feature types"
-* [OGC FG-JSON] Standard Requirements Class "spatial geometry"
-* [OGC FG-JSON] Standard Requirements Class "coordinate reference system"
-
-**Requirement 1**:
-
-If an additional resource describing the Observer in further detail is made available, it SHALL be provided using the the ```link``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/link-sem```. The ```link``` attribute SHALL be implemented using the an [OGC API Link Object] with relation ```alternate``` included in the ```links``` member JSON array.
-
-
-**Requirement 2**:
-
-If the spatial location of Observer is made available, it SHALL be provided using the ```location``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/location-sem```. The ```location``` attribute SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
-1. If the geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84 as specified in the [GeoJSON] standard, it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
-2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] standard. There SHALL additionally be a ```geometry``` member, either with a valid GeoJSON geometry value representing an approximation of the ```location``` geometry in the coordinate reference system WGS84, or with the value ```null``` if such approximation is not made available.
-
 
 ## Observation
 
