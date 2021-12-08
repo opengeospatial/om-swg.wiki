@@ -79,7 +79,7 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
     ],
     "geometry": {
         "type": "Point",
-        "coordinates": [60,202842463, 24,961141627]
+        "coordinates": [60.202842463, 24.961141627]
     },
     "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/3067",
     "where": {
