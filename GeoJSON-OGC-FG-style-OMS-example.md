@@ -12,7 +12,7 @@ Conforms to:
 
 **Requirement 1**:
 
-The Observation SHALL be provided as an extended GeoJSON Feature as specified in the [OGC FG-JSON] standard, including a ```featureType``` member with the value ```[oms-json:Observer]```.
+The Observer SHALL be encoded as an extended GeoJSON Feature as specified in the [OGC FG-JSON] standard, including a ```featureType``` member with the value ```[oms-json:Observer]```.
 
 **Requirement 2**:
 
