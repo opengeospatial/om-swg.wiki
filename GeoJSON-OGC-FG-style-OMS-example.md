@@ -28,6 +28,7 @@ If the spatial location of Observer is made available, it SHALL be provided usin
 Example:
 ```json
 {
+    "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context/observer.json" 
     "type": "Feature",
     "links": [
     {
@@ -43,7 +44,7 @@ Example:
       "title": "This document as HTML"
     },
     {
-      "href": "http://schemas.opengis.net/oms-json/1.0/observer.json",
+      "href": "http://schemas.opengis.net/oms-json/1.0/json-schema/observer.json",
       "rel": "describedby",
       "type": "application/schema+json",
       "title": "JSON Schema of this document"
