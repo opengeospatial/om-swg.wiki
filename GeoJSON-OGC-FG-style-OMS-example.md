@@ -43,7 +43,7 @@ Example:
       "title": "This document as HTML"
     },
     {
-      "href": "https://acme.example/schema/oms/observer",
+      "href": "http://schemas.opengis.net/oms-json/1.0/observer.json",
       "rel": "describedby",
       "type": "application/schema+json",
       "title": "JSON Schema of this document"
