@@ -6,9 +6,9 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
 
 Conforms to:
 * [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
-* [OGC FG-JSON] Standard Requirements Class "feature types"
-* [OGC FG-JSON] Standard Requirements Class "spatial geometry"
-* [OGC FG-JSON] Standard Requirements Class "coordinate reference system"
+* [OGC FG-JSON] Standard Requirements Class "Core"
+* [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
+* [OGC FG-JSON] Standard Requirements Class "3D"
 
 **Requirement 1**:
 
@@ -22,8 +22,8 @@ If an additional resource describing the Observer in further detail is made avai
 **Requirement 3**:
 
 If the spatial location of Observer is made available, it SHALL be provided using the "location" specifier defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/location-sem. The "location" specifier SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
-1. If the geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84, it SHALL be encoded as the value of the ```geometry``` member as specified in the [GeoJSON] Standard. There SHALL additionally be a ```where``` member with the value ```null```.
-2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] Standard. There SHALL additionally be a ```geometry``` member as specified in the [GeoJSON] Standard, either with a valid GeoJSON geometry value representing an approximation of the "location" geometry in the coordinate reference system WGS84, or with the value ```null``` if such approximation is not made available.
+1. If the "location" geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84, it SHALL be encoded as the value of the ```geometry``` member as specified in the [GeoJSON] Standard. There SHALL additionally be a ```where``` member with the value ```null```.
+2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] Standard. There MAY additionally be a ```geometry``` member as specified in the [GeoJSON] Standard, with a valid GeoJSON geometry value representing an approximation of the "location" geometry in the coordinate reference system WGS84.
 
 **Requirement 4**
 
