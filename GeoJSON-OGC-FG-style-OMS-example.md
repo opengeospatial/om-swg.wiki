@@ -2,7 +2,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
 
 ## Observer
 
-### Requirements class Observer
+### Requirements Class Observer
 
 Conforms to:
 * [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
