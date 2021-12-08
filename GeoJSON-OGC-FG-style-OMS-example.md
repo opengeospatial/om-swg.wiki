@@ -48,25 +48,25 @@ If the description of the Observer is made available, it SHALL be provided using
     "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context/observer.json" 
     "type": "Feature",
     "links": [
-    {
-      "href": "https://acme.example/oms/observers/observer001?f=json",
-      "rel": "self",
-      "type": "application/geo+json",
-      "title": "This document"
-    },
-    {
-      "href": "https://acme.example/oms/observers/observer001?f=html",
-      "rel": "alternate",
-      "type": "text/html",
-      "title": "This document as HTML"
-    },
-    {
-      "href": "http://schemas.opengis.net/oms-json/1.0/json-schema/observer.json",
-      "rel": "describedby",
-      "type": "application/schema+json",
-      "title": "JSON Schema of this document"
-    }
-  ],
+       {
+          "href": "https://acme.example/oms/observers/observer001?f=json",
+          "rel": "self",
+          "type": "application/geo+json",
+          "title": "This document"
+       },
+       {
+          "href": "https://acme.example/oms/observers/observer001?f=html",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "This document as HTML"
+       },
+       {
+          "href": "http://schemas.opengis.net/oms-json/1.0/json-schema/observer.json",
+          "rel": "describedby",
+          "type": "application/schema+json",
+          "title": "JSON Schema of this document"
+       }
+    ],
     "featureType": "[oms-json:Observer]",
     "id": "observer001",
     "geometry": {
