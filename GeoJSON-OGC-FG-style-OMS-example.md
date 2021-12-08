@@ -31,7 +31,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     },
     "where": null,
     "when": {
-        "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ] 
+        "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:01:00Z" ] 
     },
     "properties": {
         "featureType": "Observation",
@@ -41,16 +41,17 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
                 "href": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement"
             }
         ],
-        "phenomenonTime": {
-            "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:00:00Z" ]
+        "parameter": {
+           "sensorOption1": "aValue",
+           "sensorOption2": 2.5
         },
-        "resultTime": {
-            "instant": "2017-08-17T12:01:25Z"
-        },
+        "phenomenonTime": "2017-08-17T12:00:00Z/PT1M",
+        "resultTime": "2017-08-17T12:01:25Z",
         "resultQuality": "raw sensor measurement",
+        "validTime": "2017-08-17T12:01:25Z/P1D",
         "observingProcedure": {
             "href": "obsProc1",
-            "title": "stream gage"
+            "title": "stream gauge"
         },
         "observedProperty": {
             "href": "obsProp1",
@@ -82,6 +83,7 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
     }
 }
 ```
+
 ## Host
 
 ## Deployment
