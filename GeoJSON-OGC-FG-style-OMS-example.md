@@ -48,12 +48,6 @@ Example:
       "rel": "describedby",
       "type": "application/schema+json",
       "title": "JSON Schema of this document"
-    },
-    {
-      "href":"https://geojson.org/schema/Feature.json",
-      "rel":"describedby",
-      "type":"application/schema+json",
-      "title":"This a document is a GeoJSON Feature"
     }
   ],
     "featureType": "[oms-json:Observer]",
