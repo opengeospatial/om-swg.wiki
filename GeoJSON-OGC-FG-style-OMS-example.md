@@ -27,13 +27,17 @@ If the spatial location of Observer is made available, it SHALL be provided usin
 
 **Requirement 4**
 
+If the spatial location of Observer is made available using the ```where``` member, the identifier of the coordinate reference system used for the coordinates defining the geometry SHALL be provided using the ```coordRefSys``` member, and its value SHALL be of type JSON string.
+
+**Requirement 5**
+
 If the name of the Observer is made available, it SHALL be provided using the ```name``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one name for an Observer is not supported.
 
 **Recommendation 1**
 
 A human-readable name SHOULD be made available for an Observer to help identifying Observers and to distinguish between them.
 
-**Requirement 5**
+**Requirement 6**
 
 If the description of the Observer is made available, it SHALL be provided using the ```description``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one description for an Observer is not supported.
 
