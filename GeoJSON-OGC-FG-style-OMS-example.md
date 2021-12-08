@@ -77,7 +77,6 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
     "featureType": "[oms-json:Observer]",
     "@type": [ "Feature", "Observer" ],
     "id": "https://acme.example/oms/observers/observer001",
-    "@id": "https://acme.example/oms/observers/observer001",
     "geometry": {
         "type": "Point",
         "coordinates": [60,202842463, 24,961141627]
