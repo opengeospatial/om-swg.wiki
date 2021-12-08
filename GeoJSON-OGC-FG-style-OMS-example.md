@@ -59,16 +59,16 @@ Example:
     "id": "observer001",
     "geometry": {
         "type": "Point",
-        "coordinates": []
+        "coordinates": [60,202842463, 24,961141627]
     },
-    "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/5555",
+    "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/3067",
     "where": {
       "type": "Point",
-      "coordinates": []
+      "coordinates": [6675749, 386987]
     },
     "properties": {
-      "name": ["ACME River flow Sensor 001"],
-      "description": "A really smooth sensor"
+      "name": "Helsinki/Kumpula automatic weather station",
+      "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines."
     }
 }
 ```
