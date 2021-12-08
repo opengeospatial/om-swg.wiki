@@ -41,11 +41,20 @@ A human-readable name SHOULD be made available for an Observer to help identifyi
 
 If the description of the Observer is made available, it SHALL be provided using the ```description``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one description for an Observer is not supported.
 
- 
+**Requirement 7**
+
+If a JSON-LD context is made available for an OMS Feature object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
+
+**Requirement 8**
+
+If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
+
+
 ### Example
 ```json
 {
-    "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context/observer.json" 
+    "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context.json"
+    "@type": [ "Observer", "Feature" ],
     "type": "Feature",
     "links": [
        {
