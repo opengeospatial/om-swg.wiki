@@ -57,7 +57,7 @@ Conforms to
 
 **Requirement 1**:
 
-If an additional resource describing the Observer in further detail if made available, it SHALL be provided using the the ```link``` attribute defined by OMS requirement ```http://www.opengis.net/spec/om/3.0/req/gen/link-sem```. The ```link``` attribute SHALL be implemented using the an OGC API Link Object with relation ```alternate``` included in the ```links``` member JSON array.
+If an additional resource describing the Observer in further detail is made available, it SHALL be provided using the the ```link``` attribute defined by OMS requirement ```http://www.opengis.net/spec/om/3.0/req/gen/link-sem```. The ```link``` attribute SHALL be implemented using the an OGC API Link Object with relation ```alternate``` included in the ```links``` member JSON array.
 
 
 **Requirement 2**:
