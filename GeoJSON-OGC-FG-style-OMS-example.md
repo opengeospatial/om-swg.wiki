@@ -42,7 +42,7 @@ A human-readable name SHOULD be made available for an Observer to help identifyi
 If the description of the Observer is made available, it SHALL be provided using the ```description``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one description for an Observer is not supported.
 
  
-### Example:
+### Example
 ```json
 {
     "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context/observer.json" 
