@@ -49,7 +49,6 @@ If a JSON-LD context is made available for an OMS Feature object, it SHALL be en
 
 If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
 
-
 ### Example
 ```json
 {
