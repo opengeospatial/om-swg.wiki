@@ -63,13 +63,9 @@ The ```link``` attribute defined by OMS requirement ```http://www.opengis.net/sp
 **Requirement 2**:
 
 The ```location``` attribute defined by OMS requirement ```http://www.opengis.net/spec/om/3.0/req/gen/location-sem``` SHALL be implemented using either of the following two options depending on the coordinate reference system used:
-1. If the ```location``` geometry of the Observer can be represented as a valid GeoJSON geometry (one of the GeoJSON geometry types, in WGS84), it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
-2. If the ```location``` geometry of the Observer cannot be represented as a valid GeoJSON geometry, it is encoded as the value of the ```where``` member. There MAY additionally be a ```geometry``` member with a valid GeoJSON geometry value in the coordinate reference system WGS84 as specified in the GeoJSON standard representing an approximation of the ```location``` geometry. If such approximation is not available, the ```geometry``` member SHALL be provided with value ```null```.
-.
+1. If the geometry can be represented as a valid GeoJSON geometry (one of the GeoJSON geometry types, in WGS84), it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
+2. If the geometry cannot be represented as a valid GeoJSON geometry, it SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] standard. There SHALL additionally be a ```geometry``` member, either with a valid GeoJSON geometry value representing an approximation of the ```location``` geometry, in the coordinate reference system WGS84 as specified in the [GeoJSON] standard if available, or with the value ```null``` if such approximation is not available.
 
-
-**Recommendation 1**
-If the ```location``` geometry of the Observer is encoded as the value of the ```where``` member, a valid GeoJSON geometry MAY additionally be provided in the ```geometry``` member in the coordinate reference system WGS84 as specified in the GeoJSON standard. (otherwise "geometry" is set to null).
 
 ## Observation
 
