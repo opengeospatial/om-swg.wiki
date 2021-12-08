@@ -53,9 +53,6 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
 ```json
 {
     "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context.json"
-    "@type": [ "Observer", "Feature" ],
-    "@id": "https://acme.example/oms/observers/observer001",
-    "type": "Feature",
     "links": [
        {
           "href": "https://acme.example/oms/observers/observer001?f=json",
@@ -76,8 +73,11 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
           "title": "JSON Schema of this document"
        }
     ],
+    "type": "Feature",
+    "@type": [ "Observer", "Feature" ],
     "featureType": "[oms-json:Observer]",
     "id": "https://acme.example/oms/observers/observer001",
+    "@id": "https://acme.example/oms/observers/observer001",
     "geometry": {
         "type": "Point",
         "coordinates": [60,202842463, 24,961141627]
