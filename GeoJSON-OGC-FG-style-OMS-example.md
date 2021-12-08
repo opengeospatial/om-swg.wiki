@@ -45,6 +45,10 @@ If the description of the Observer is made available, it SHALL be provided using
 
 If a JSON-LD context is made available for an OMS Feature object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
 
+**Recommendation 2**
+
+Unless a more specific JSON-LD context is made available for the OMS JSON Feature object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
+
 **Requirement 8**
 
 If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
