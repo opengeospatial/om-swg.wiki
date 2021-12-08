@@ -62,7 +62,7 @@ If an additional resource describing the Observer in further detail is made avai
 
 **Requirement 2**:
 
-If a spatial location of Observer is made available, it SHALL be provided using the ```location``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/location-sem```. The ```location``` attribute SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
+If the spatial location of Observer is made available, it SHALL be provided using the ```location``` attribute defined by [OMS] Requirement ```http://www.opengis.net/spec/om/3.0/req/gen/location-sem```. The ```location``` attribute SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
 1. If the geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84 as specified in the [GeoJSON] standard, it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
 2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] standard. There SHALL additionally be a ```geometry``` member, either with a valid GeoJSON geometry value representing an approximation of the ```location``` geometry in the coordinate reference system WGS84, or with the value ```null``` if such approximation is not made available.
 
