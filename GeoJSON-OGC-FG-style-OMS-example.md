@@ -25,6 +25,19 @@ If the spatial location of Observer is made available, it SHALL be provided usin
 1. If the geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84 as specified in the [GeoJSON] standard, it SHALL be encoded as the value of the ```geometry``` member. There SHALL additionally be a ```where``` member with the value ```null```.
 2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] standard. There SHALL additionally be a ```geometry``` member, either with a valid GeoJSON geometry value representing an approximation of the ```location``` geometry in the coordinate reference system WGS84, or with the value ```null``` if such approximation is not made available.
 
+**Requirement 4**
+
+If the name of the Observer is made available, it SHALL be provided using the ```name``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one name for an Observer is not supported.
+
+**Recommendation 1**
+
+A human-readable name SHOULD be made available for an Observer to help identifying Observers an to distinguish between them.
+
+**Requirement 5**
+
+If the description of the Observer is made available, it SHALL be provided using the ```description``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one description for an Observer is not supported.
+
+ 
 Example:
 ```json
 {
