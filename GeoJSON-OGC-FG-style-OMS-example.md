@@ -47,7 +47,7 @@ If a JSON-LD context is made available for an OMS Feature object, it SHALL be en
 
 **Recommendation 2**
 
-Unless a more specific JSON-LD context is made available for the OMS JSON Feature object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
+Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS JSON Feature object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
 
 **Requirement 8**
 
