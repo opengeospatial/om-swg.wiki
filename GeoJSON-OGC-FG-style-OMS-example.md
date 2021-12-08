@@ -31,7 +31,7 @@ If the name of the Observer is made available, it SHALL be provided using the ``
 
 **Recommendation 1**
 
-A human-readable name SHOULD be made available for an Observer to help identifying Observers an to distinguish between them.
+A human-readable name SHOULD be made available for an Observer to help identifying Observers and to distinguish between them.
 
 **Requirement 5**
 
