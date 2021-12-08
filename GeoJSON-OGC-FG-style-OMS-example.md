@@ -2,8 +2,6 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
 
 ## Observer
 
-
-```
 ### Requirements class Observer
 
 Conforms to:
@@ -69,6 +67,7 @@ Example:
       "description": "A really smooth sensor"
     }
 }
+```
 
 ## Observation
 
