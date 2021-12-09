@@ -101,7 +101,7 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
       "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines.",
       "relatedObservation": {
           "href": "https://acme.example/oms/collections/observations/items/?observer=observer001",
-          "rel": "collection",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observations produced by this observer"
       },
