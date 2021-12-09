@@ -55,7 +55,7 @@ Conforms to:
 * [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
 * [OGC FG-JSON] Standard Requirements Class "3D"
 
-### Observer
+### Observer Object
 
 **Requirement 13**:
 
@@ -164,47 +164,47 @@ If the additional metadata descriptions for this Observer are made available, th
 }
 ```
 
-### Observation
+### Observation Object
 
-### Host
+### Host Object
 
-### Deployment
+### Deployment Object
 
-### ObservedProperty
+### ObservedProperty Object
 
-### ObservingProcedure
+### ObservingProcedure Object
 
-### SpatialSample
+### SpatialSample Object
 
-### GenericDomainFeature
+### GenericDomainFeature Object
 
-### ObservationCollection
+### ObservationCollection Object
 
-### ObservationCharacteristics
+### ObservationCharacteristics Object
 
-### ObservingCapability
+### ObservingCapability Object
 
 ## Requirements Class Samples Core
 
-### Sample
+### Sample Object
 
-### MaterialSample
+### MaterialSample Object
 
-### SpatialSample
+### SpatialSample Object
 
-### StatisticalSample
+### StatisticalSample Object
 
-### Sampling
+### Sampling Object
 
-### Sampler
+### Sampler Object
 
-### PreparationProcedure
+### PreparationProcedure Object
 
-### PreparationStep
+### PreparationStep Object
 
-### SamplingProcedure
+### SamplingProcedure Object
 
-### SampleCollection
+### SampleCollection Object
 
 
 ## Requirements Class JSON-LD Support
