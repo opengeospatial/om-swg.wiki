@@ -48,7 +48,7 @@ If an OMS GeoJSON Object member is a Linked Collection Member, it SHALL be encod
 
 ## Requirements Class Observations Core
 Conforms to:
-* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
+* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic```.
 * [OGC FG-JSON] Standard Requirements Class "Core"
 * [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
 * [OGC FG-JSON] Standard Requirements Class "3D"
