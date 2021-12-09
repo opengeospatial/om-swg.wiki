@@ -58,6 +58,8 @@ Conforms to:
 
 Observer Object is a Located, Named, Described, and Externally Linked OMS GeoJSON Object as defined in Requirements 3, 5, 6 and 7. It implements the [OMS] concept defined by the Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem and has a ```featureType``` member with value ```[oms-geojson:Observer]```.
 
+[Drafting note: "[oms-geojson:Observer]" is a safe CURIE, a shorthand for http://www.opengis.net/omm/3.0:Observer] 
+
 **Requirement 14**
 
 If the collection of Observations created by this Observer is made available, they SHALL be provided using the ```relatedObservations``` sub-member of the ```properties``` member. The ```relatedObservations``` is a Linked Collection Member as specified in Requirement 9.
