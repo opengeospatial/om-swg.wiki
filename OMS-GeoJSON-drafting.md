@@ -221,4 +221,5 @@ Unless a more specific or otherwise more suitable JSON-LD context is made availa
 
 If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
 
+## Requirements Class 3D Geometry Support
 
