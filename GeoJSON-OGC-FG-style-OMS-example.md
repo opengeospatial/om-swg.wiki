@@ -99,25 +99,25 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
     "properties": {
       "name": "Helsinki/Kumpula automatic weather station",
       "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines.",
-      "relatedObservation": {
+      "relatedObservations": {
           "href": "https://acme.example/oms/collections/observations/items/?observer=observer001",
           "rel": "items",
           "type": "application/json",
           "title": "Collection of observations produced by this observer"
       },
-      "deployment": {
+      "deployments": {
           "href": "https://acme.example/oms/collections/deployments/items/?observer=observer001",
           "rel": "items",
           "type": "application/json",
           "title": "Collection of deployments of this observer"
       },
-      "observableProperty": {
+      "observableProperties": {
           "href": "https://acme.example/oms/collections/observableProperties/items/?observer=observer001",
           "rel": "items",
           "type": "application/json",
           "title": "Collection of observable properties available from this observer"
       },
-      "observingProcedure": {
+      "observingProcedures": {
           "href": "https://acme.example/oms/collections/observingProcedure/items/?observer=observer001",
           "rel": "items",
           "type": "application/json",
