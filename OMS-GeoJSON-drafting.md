@@ -51,7 +51,6 @@ Conforms to:
 * [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic```.
 * [OGC FG-JSON] Standard Requirements Class "Core"
 * [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
-* [OGC FG-JSON] Standard Requirements Class "3D"
 
 ### Observer Object
 
@@ -206,18 +205,18 @@ If the additional metadata descriptions for this Observer are made available, th
 
 
 ## Requirements Class JSON-LD Support
+Conforms to:
+* [JSON-LD] Standard 
 
 **Requirement 10**
 
-If a JSON-LD context is made available for an OMS GeoJSON object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
+If a JSON-LD context is made available for an OMS GeoJSON Object, it SHALL be encoded using the ```@context``` member. Additionally the ```@type``` member SHALL be used to point to the implemented OMS Concept as specified in the Table x.
 
 **Recommendation 11**
 
-Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS GeoJSON object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
+Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS GeoJSON Object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
 
-**Requirement 12**
-
-If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
 
 ## Requirements Class 3D Geometry Support
-
+Conforms to:
+* [OGC FG-JSON] Standard Requirements Class "3D"
