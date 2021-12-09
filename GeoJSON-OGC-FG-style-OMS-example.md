@@ -101,31 +101,32 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
       "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines.",
       "relatedObservation": {
           "href": "https://acme.example/oms/collections/observations/items/?observer=observer001",
-          "rel": "collection-items",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observations produced by this observer"
       },
       "deployment": {
           "href": "https://acme.example/oms/collections/deployments/items/?observer=observer001",
-          "rel": "collection-items",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of deployments of this observer"
       },
       "observableProperty": {
           "href": "https://acme.example/oms/collections/observableProperties/items/?observer=observer001",
-          "rel": "collection-items",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observable properties available from this observer"
       },
       "observingProcedure": {
           "href": "https://acme.example/oms/collections/observingProcedure/items/?observer=observer001",
-          "rel": "collection-items",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observing procedures supported by this observer"
       },
       "metadata": [
          {
             "href": "https://acme.example/meta/collections/observers/items/observer001",
+            "type": "application/geo+json",
             "title": "Metadata record for this observer"
          }
       ]
