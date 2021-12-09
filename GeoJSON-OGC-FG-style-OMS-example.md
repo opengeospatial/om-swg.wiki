@@ -1,77 +1,44 @@
 https://miro.com/app/board/o9J_ltk1Z7Q=/
 
-## Observer
-
-### Requirements Class Observer
-
-Conforms to:
-* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
-* [OGC FG-JSON] Standard Requirements Class "Core"
-* [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
-* [OGC FG-JSON] Standard Requirements Class "3D"
+## Common
 
 **Requirement 1**:
 
-The Observer object defined by the [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem SHALL be encoded as an extended GeoJSON Feature as specified in the [OGC FG-JSON] Standard, including a ```featureType``` member with value ```[oms-json:Observer]```.
-
-**Requirement 2**:
-
-If an additional resource describing the Observer in further detail is made available, it SHALL be provided using the ```link``` specifier defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/link-sem. The "link" specifier SHALL be implemented using the an [Link Object] with relation ```alternate``` included in the ```links``` member JSON array.
-
-
-**Requirement 3**:
-
-If the spatial location of Observer is made available, it SHALL be provided using the "location" specifier defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/location-sem. The "location" specifier SHALL be implemented using one of the following two options depending on the geometry type and the coordinate reference system used:
+If an OMS GeoJSON Object is a Located Object, it SHALL implement the "location" specifier defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/location-sem. The "location" specifier SHALL be encoded using one of the following two options depending on the geometry type and the coordinate reference system used:
 1. If the "location" geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84, it SHALL be encoded as the value of the ```geometry``` member as specified in the [GeoJSON] Standard. There SHALL additionally be a ```where``` member with the value ```null```.
 2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] Standard. There MAY additionally be a ```geometry``` member as specified in the [GeoJSON] Standard, with a valid GeoJSON geometry value representing an approximation of the "location" geometry in the coordinate reference system WGS84.
 
-**Requirement 4**
+**Requirement 2**
 
-If the spatial location of Observer is made available using the ```where``` member, the identifier of the coordinate reference system used for the coordinates defining the geometry SHALL be provided using the ```coordRefSys``` member as specified in the [OGC FG-JSON] Standard.
+If the location of a Located Object is encoded using the ```where``` member, the identifier of the coordinate reference system used for the coordinates defining the geometry SHALL be provided using the ```coordRefSys``` member as specified in the [OGC FG-JSON] Standard.
 
-**Requirement 5**
+**Requirement 3**
 
-If the name of the Observer is made available, it SHALL be provided using the ```name``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one name for an Observer is not allowed.
+If an OMS GeoJSON Object is a Named Object, its name SHALL be encoded using the ```name``` sub-member of the ```properties``` member with a value of type JSON string. Providing more than one name for Named Object is not allowed.
 
 **Recommendation 1**
 
-A human-readable name SHOULD be made available for an Observer to help identifying it and distinguishing between it and other Observers.
+A human-readable name SHOULD be made available for a Named Object to help identifying it and distinguishing between it and other Named Objects.
+
+**Requirement 4**
+
+If an OMS GeoJSON Object is a Described Object, its textual description SHALL be encoded using the ```description``` sub-member of the ```properties``` member with value of type JSON string. Providing more than one description for a Described Object is not allowed.
+
+**Requirement 5**:
+
+If an an OMS GeoJSON Object is an Externally Linked Object, it SHALL implement the "link" specifier providing an additional resource describing it further detail, as defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/link-sem. The "link" specifier SHALL be encoded using the an [Link Object] with relation type ```rel="alternate"``` included in the JSON Array value of the Externally Linked Object member ```links```.
 
 **Requirement 6**
 
-If the description of the Observer is made available, it SHALL be provided using the ```description``` sub-member of the ```properties``` member, and its value SHALL be of type JSON string. Providing more than one description for an Observer is not allowed.
+If an OMS GeoJSON Object member is an Embedded Collection Member, it SHALL be encoded using an a member with the value of type JSON Array consisting of JSON Objects of type other than [Link Object].
 
 **Requirement 7**
 
-If an OMS GeoJSON Object member with multiplicity of ```0..*``` or ```1..*``` is an Embedded Collection Member it SHALL be encoded using an JSON Array of JSON Objects of type other than [Link Object].
+If an OMS GeoJSON Object member is a Linked Collection Member, it SHALL be encoded using a member either with value of type 
+* JSON Array consisting of [Link Objects] pointing to individual remote resources, or
+* [Link Object] with relation type ```rel="items"``` pointing to items of a collection of remote resources.
 
 **Requirement 8**
-
-If an OMS GeoJSON Object member with multiplicity of ```0..*``` or ```1..*``` is a Linked Collection Member it SHALL be encoded either using 
-* an JSON Array of [Link Objects] pointing to individual remote resources or
-* a single [Link Object] with relation type ```rel="items"``` pointing to a collection of remote resources.
-
-**Requirement 9**
-
-If the collection of Observations created by this Observer is made available, they SHALL be provided using the ```relatedObservations``` sub-member of the ```properties``` member. The ```relatedObservations``` is a Linked Collection Member as specified in Requirement 8.
-
-**Requirement 10**
-
-If the collection of Deployments of this Observer is made available, they SHALL be provided using the ```deployments``` sub-member of the ```properties``` member. The ```deployments``` is a Linked Collection Member as specified in Requirement 8.
-
-**Requirement 11**
-
-If the collection of ObservableProperties of this Observer is made available, they SHALL be provided using the ```observableProperties``` sub-member of the ```properties``` member. The ```observableProperties``` is a Linked Collection Member as specified in Requirement 8.
-
-**Requirement 12**
-
-If the collection of ObservingProcedures of this Observer is made available, they SHALL be provided using the ```observingProcedures``` sub-member of the ```properties``` member. The ```observingProcedures``` is a Linked Collection Member as specified in Requirement 8.
-
-**Requirement 13**
-
-If the additional metadata descriptions for this Observer are made available, they SHALL be provided using the ```metadata``` sub-member of the ```properties``` member. The ```metadata``` is a Linked Collection Member as specified in Requirement 8.
-
-**Requirement 14**
 
 If a JSON-LD context is made available for an OMS GeoJSON object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
 
@@ -79,9 +46,42 @@ If a JSON-LD context is made available for an OMS GeoJSON object, it SHALL be en
 
 Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS GeoJSON object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
 
-**Requirement 15**
+**Requirement 9**
 
 If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
+
+## Requirements Class Core
+Conforms to:
+* [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
+* [OGC FG-JSON] Standard Requirements Class "Core"
+* [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
+* [OGC FG-JSON] Standard Requirements Class "3D"
+
+**Requirement 10**:
+
+Observer Object is a Located, Named, Described, and Externally Linked Object as defined in Requirements 1, 3, 4 and 5 implementing [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem. An Observer Object SHALL be encoded as an extended GeoJSON Feature as specified in the [OGC FG-JSON] Standard, including a ```featureType``` member with value ```[oms-json:Observer]```.
+
+
+**Requirement 11**
+
+If the collection of Observations created by this Observer is made available, they SHALL be provided using the ```relatedObservations``` sub-member of the ```properties``` member. The ```relatedObservations``` is a Linked Collection Member as specified in Requirement 8.
+
+**Requirement 12**
+
+If the collection of Deployments of this Observer is made available, they SHALL be provided using the ```deployments``` sub-member of the ```properties``` member. The ```deployments``` is a Linked Collection Member as specified in Requirement 8.
+
+**Requirement 13**
+
+If the collection of ObservableProperties of this Observer is made available, they SHALL be provided using the ```observableProperties``` sub-member of the ```properties``` member. The ```observableProperties``` is a Linked Collection Member as specified in Requirement 8.
+
+**Requirement 14**
+
+If the collection of ObservingProcedures of this Observer is made available, they SHALL be provided using the ```observingProcedures``` sub-member of the ```properties``` member. The ```observingProcedures``` is a Linked Collection Member as specified in Requirement 8.
+
+**Requirement 15**
+
+If the additional metadata descriptions for this Observer are made available, they SHALL be provided using the ```metadata``` sub-member of the ```properties``` member. The ```metadata``` is a Linked Collection Member as specified in Requirement 8.
+
 
 ### Example
 ```json
