@@ -125,7 +125,7 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
       },
       "metadata": [
          {
-            "href": "https://acme.example/meta/collections/observers/items/observer001",
+            "href": "https://acme.example/meta/collections/OMSCatalog/items/observer001",
             "type": "application/geo+json",
             "title": "Metadata record for this observer"
          }
