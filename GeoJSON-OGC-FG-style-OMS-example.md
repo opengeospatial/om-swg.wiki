@@ -67,6 +67,8 @@ Conforms to:
 * [OGC FG-JSON] Standard Requirements Class "Feature Types and Schemas"
 * [OGC FG-JSON] Standard Requirements Class "3D"
 
+### Observer
+
 **Requirement 13**:
 
 Observer Object is a Located, Named, Described, and Externally Linked OMS GeoJSON Object as defined in Requirements 3, 5, 6 and 7. It implements the [OMS] concept defined by the Requirement http://www.opengis.net/spec/om/3.0/req/obs-cpt/Observer/Observer-sem and has a ```featureType``` member with value ```[oms-geojson:Observer]```.
@@ -92,7 +94,8 @@ If the collection of ObservingProcedures of this Observer is made available, the
 If the additional metadata descriptions for this Observer are made available, they SHALL be provided using the ```metadata``` sub-member of the ```properties``` member. The ```metadata``` is a Linked Collection Member as specified in Requirement 9.
 
 
-### Example
+**Example**:
+
 ```json
 {
     "@context": "http://schemas.opengis.net/oms-json/1.0/ld-context.json"
@@ -173,7 +176,7 @@ If the additional metadata descriptions for this Observer are made available, th
 }
 ```
 
-## Observation
+### Observation
 
 ```json
 {
