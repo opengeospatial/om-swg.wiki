@@ -32,17 +32,17 @@ If an OMS GeoJSON Object is a Described Object, its textual description SHALL be
 
 **Requirement 7**:
 
-If an an OMS GeoJSON Object is an Externally Linked Object, it SHALL implement the "link" specifier providing an additional resource describing it further detail, as defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/link-sem. The "link" specifier SHALL be encoded using the an [Link Object] with relation type ```rel="alternate"``` included in the JSON Array value of the Externally Linked Object member ```links```.
+If an an OMS GeoJSON Object is an Externally Linked Object, it SHALL implement the "link" specifier providing an additional resource describing it further detail, as defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/link-sem. The "link" specifier SHALL be encoded using the an Link Object with relation type ```rel="alternate"``` included in the JSON Array value of the Externally Linked Object member ```links```.
 
 **Requirement 8**
 
-If an OMS GeoJSON Object member is an Embedded Collection Member, it SHALL be encoded using an a member with the value of type JSON Array consisting of JSON Objects of type other than [Link Object].
+If an OMS GeoJSON Object member is an Embedded Collection Member, it SHALL be encoded using an a member with the value of type JSON Array consisting of JSON Objects of type other than Link Object.
 
 **Requirement 9**
 
 If an OMS GeoJSON Object member is a Linked Collection Member, it SHALL be encoded using a member either with value of type 
-* JSON Array consisting of [Link Objects] pointing to individual remote resources, or
-* [Link Object] with relation type ```rel="items"``` pointing to items of a collection of remote resources.
+* JSON Array consisting of Link Objects pointing to individual remote resources, or
+* Link Object with relation type ```rel="items"``` pointing to items of a collection of remote resources.
 
 
 
