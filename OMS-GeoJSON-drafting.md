@@ -11,8 +11,8 @@ Link Object is an JSON Object describing a Web Link according to [RFC 8288] betw
 **Requirement 3**:
 
 If an OMS GeoJSON Object is a Located Object, it SHALL implement the "location" specifier defined by [OMS] Requirement http://www.opengis.net/spec/om/3.0/req/gen/location-sem. The "location" specifier SHALL be encoded using one of the following two options depending on the geometry type and the coordinate reference system used:
-1. If the "location" geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84, it SHALL be encoded as the value of the ```geometry``` member as specified in the [GeoJSON] Standard. There SHALL additionally be a ```where``` member with the value ```null```.
-2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] Standard. There MAY additionally be a ```geometry``` member as specified in the [GeoJSON] Standard, with a valid GeoJSON geometry value representing an approximation of the "location" geometry in the coordinate reference system WGS84.
+1. If the "location" geometry can be represented as a valid GeoJSON geometry in the coordinate reference system WGS84, it SHALL be encoded as the value of the ```geometry``` member as specified in the [GeoJSON] Standard. There MAY additionally be a ```where``` member with an identical value with the ```geometry``` member.
+2. Otherwise, the geometry SHALL be encoded as the value of the ```where``` member as specified in the [OGC FG-JSON] Standard. There SHALL additionally be a ```geometry``` member as specified in the [GeoJSON] Standard, either with a valid GeoJSON geometry value representing an approximation of the "location" geometry in the coordinate reference system WGS84 if available, or value ```null```.
 
 **Requirement 4**
 
