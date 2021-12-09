@@ -6,7 +6,8 @@ https://miro.com/app/board/o9J_ltk1Z7Q=/
 
 An OMS GeoJSON Object is a GeoJSON Object implementing one of the Observations, Measurements and Samples concepts defined in the [OMS] Standard encoded as an OGC JSON Feature as specified in the [OGC FG-JSON] Standard.
 
-**Requirement 2**
+**Requirement 2**:
+
 Link Object is an JSON Object describing a Web Link according to [RFC 8288] between two resources as specified in the [OGC API Common] Standard.
 
 **Requirement 3**:
