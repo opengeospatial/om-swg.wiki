@@ -46,21 +46,9 @@ If an OMS GeoJSON Object member is a Linked Collection Member, it SHALL be encod
 * JSON Array consisting of [Link Objects] pointing to individual remote resources, or
 * [Link Object] with relation type ```rel="items"``` pointing to items of a collection of remote resources.
 
-## Requirements Class JSON-LD Support
 
-**Requirement 10**
 
-If a JSON-LD context is made available for an OMS GeoJSON object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
-
-**Recommendation 11**
-
-Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS GeoJSON object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
-
-**Requirement 12**
-
-If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
-
-## Requirements Class Core
+## Requirements Class Observations Core
 Conforms to:
 * [OMS] Standard Requirements Class ```http://www.opengis.net/spec/om/3.0/conf/obs-basic/Observer```.
 * [OGC FG-JSON] Standard Requirements Class "Core"
@@ -178,80 +166,59 @@ If the additional metadata descriptions for this Observer are made available, th
 
 ### Observation
 
-```json
-{
-    "type": "Feature",
-    "id": "obs001",
-    "geometry": {
-        "type": "Point",
-        "coordinates": []
-    },
-    "where": null,
-    "when": {
-        "interval": [ "2017-08-17T12:00:00Z", "2017-08-17T12:01:00Z" ] 
-    },
-    "properties": {
-        "featureType": "Observation",
-        "observationType": [
-            {
-                "title": "Measurement",
-                "href": "http://www.opengis.net/def/observation-type/OGC/0/by-result-type/measurement"
-            }
-        ],
-        "parameter": {
-           "sensorOption1": "aValue",
-           "sensorOption2": 2.5
-        },
-        "phenomenonTime": "2017-08-17T12:00:00Z/PT1M",
-        "resultTime": "2017-08-17T12:01:25Z",
-        "resultQuality": "raw sensor measurement",
-        "validTime": "2017-08-17T12:01:25Z/P1D",
-        "observingProcedure": {
-            "href": "obsProc1",
-            "title": "stream gauge"
-        },
-        "observedProperty": {
-            "href": "obsProp1",
-            "title": "stream flow"
-        },
-        "observer": {
-            "href": "observer001",
-            "title" :"ACME River flow Sensor 001"
-        },
-        "host": {
-            "href": "A060005050",
-            "title": "Le Rhin en Allemagne [Kehl Kronenhof]"
-        },
-        "ultimateFeatureOfInterest": {
-            "href": "A---0000",
-            "title": "the Rhine in France"
-        },
-        "proximateFeatureOfInterest": {
-            "href": "sample001",
-            "title": "Point sample around Le Rhin en Allemagne [Kehl Kronenhof]"
-        },
-        "result": {
-            "unitOfMeasure": {
-                "href": "http://qudt.org/vocab/unit/L-PER-SEC",
-                "title": "Litre Per Second"
-            },
-            "value": 2.73
-        }
-    }
-}
-```
+### Host
 
-## Host
+### Deployment
 
-## Deployment
+### ObservedProperty
 
-## ObservedProperty
+### ObservingProcedure
 
-## ObservingProcedure
+### SpatialSample
 
-## SpatialSample
+### GenericDomainFeature
 
-## GenericDomainFeature
+### ObservationCollection
 
+### ObservationCharacteristics
+
+### ObservingCapability
+
+## Requirements Class Samples Core
+
+### Sample
+
+### MaterialSample
+
+### SpatialSample
+
+### StatisticalSample
+
+### Sampling
+
+### Sampler
+
+### PreparationProcedure
+
+### PreparationStep
+
+### SamplingProcedure
+
+### SampleCollection
+
+
+## Requirements Class JSON-LD Support
+
+**Requirement 10**
+
+If a JSON-LD context is made available for an OMS GeoJSON object, it SHALL be encoded using the ```@context``` member as specified in the [JSON-LD] Standard.
+
+**Recommendation 11**
+
+Unless a more specific or otherwise more suitable JSON-LD context is made available for the OMS GeoJSON object, the ```@context``` member SHOULD have the value ```http://schemas.opengis.net/oms-json/1.0/ld-context.json```.
+
+**Requirement 12**
+
+If a JSON-LD context is made available for an Observer object using the ```@content``` member, the ```@type``` member with value ```Observer``` SHALL be used to describe the object type as specified in the [JSON-LD] Standard.
 
 
