@@ -69,6 +69,12 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
           "title": "This document"
        },
        {
+          "href": "https://acme.example/oms/collections/observers/f=json",
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Collection this observer belongs to"
+       },
+       {
           "href": "https://acme.example/oms/collections/observers/items/observer001?f=html",
           "rel": "alternate",
           "type": "text/html",
@@ -101,19 +107,19 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
       },
       "deployment": {
           "href": "https://acme.example/oms/collections/deployments/items/?observer=observer001",
-          "rel": "collection",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of deployments of this observer"
       },
       "observableProperty": {
           "href": "https://acme.example/oms/collections/observableProperties/items/?observer=observer001",
-          "rel": "collection",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observable properties available from this observer"
       },
       "observingProcedure": {
           "href": "https://acme.example/oms/collections/observingProcedure/items/?observer=observer001",
-          "rel": "collection",
+          "rel": "items",
           "type": "application/json",
           "title": "Collection of observing procedures supported by this observer"
       }
