@@ -1,6 +1,6 @@
 https://miro.com/app/board/o9J_ltk1Z7Q=/
 
-## Common
+## OMS GeoJSON Common
 
 **Requirement 1**
 
