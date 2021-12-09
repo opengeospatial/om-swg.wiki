@@ -63,13 +63,13 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
     "id": "https://acme.example/oms/observers/observer001",
     "links": [
        {
-          "href": "https://acme.example/oms/observers/observer001?f=json",
+          "href": "https://acme.example/oms/collections/observers/items/observer001?f=json",
           "rel": "self",
-          "type": "application/geo+json",
+          "type": "application/vnd.ogc.fg+json",
           "title": "This document"
        },
        {
-          "href": "https://acme.example/oms/observers/observer001?f=html",
+          "href": "https://acme.example/oms/collections/observers/items/observer001?f=html",
           "rel": "alternate",
           "type": "text/html",
           "title": "This document as HTML"
@@ -92,7 +92,31 @@ If a JSON-LD context is made available for an Observer object using the ```@cont
     },
     "properties": {
       "name": "Helsinki/Kumpula automatic weather station",
-      "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines."
+      "description": "Integrated weather observation station device, fully compliant with World Meteorological Organization guidelines.",
+      "relatedObservation": {
+          "href": "https://acme.example/oms/collections/observations/items/?observer=observer001",
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Collection of observations produced by this observer"
+      },
+      "deployment": {
+          "href": "https://acme.example/oms/collections/deployments/items/?observer=observer001",
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Collection of deployments of this observer"
+      },
+      "observableProperty": {
+          "href": "https://acme.example/oms/collections/observableProperties/items/?observer=observer001",
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Collection of observable properties available from this observer"
+      },
+      "observingProcedure": {
+          "href": "https://acme.example/oms/collections/observingProcedure/items/?observer=observer001",
+          "rel": "collection",
+          "type": "application/json",
+          "title": "Collection of observing procedures supported by this observer"
+      }
     }
 }
 ```
