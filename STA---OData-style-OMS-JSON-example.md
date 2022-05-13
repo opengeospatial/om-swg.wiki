@@ -226,7 +226,7 @@ GET …/vx.y/ObservationCollection(1)?$expand=
 	"unit": {
 		"name": "Litre per second",
 		"symbol": "L/s",
-		"http://qudt.org/vocab/unit/L-PER-SEC"
+		"link": "http://qudt.org/vocab/unit/L-PER-SEC"
 	},
 	"metadata": "Some Data that is very meta",
 	"Host": {
