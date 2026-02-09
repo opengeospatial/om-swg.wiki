@@ -1,0 +1,1 @@
+With the introduction of the classes from the European INSPIRE Environmental Monitoring Facilities model (reduced to Monitoring Facility), some new concepts have been proposed
