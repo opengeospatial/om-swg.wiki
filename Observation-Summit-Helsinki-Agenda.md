@@ -42,7 +42,7 @@
   - GONAR
   
 ## FUTURE 
-- Where are we going / challenges (to crowd source the set up stage slides)
+- Discussion on where are we going / challenges (to crowd source the set up stage slides. Note: these are not presentations, these are 1 slide to trigger the discussion. Presentations under Demos)
   - Hosting vocabs/ontologies
     - Observable Property/Procedure [requirements](https://github.com/soilwise-he/soil-observation-data-encodings/tree/main/COMMON#special-relationship-between-observed-property-observing-procedure-and-uom)
   - Data Quality (Hylke)
