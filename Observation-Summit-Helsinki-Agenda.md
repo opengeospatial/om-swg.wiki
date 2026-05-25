@@ -4,25 +4,25 @@
   - Introduction - State of the Observations standards [10 min]
     - as a teaser for the next slot
   - DEMOs (use cases driven, technology second) [80 min]
-    - Agri-sensor (Sara Saeedi considered confirmed)
-    - Agriculture Information Model (Piotr)
-    - Soil (Dries Luts)
-    - Emissions observations (Steve)
-    - Air Quality in Citizen Science 
+    - Agri-sensor (Sara Saeedi confirmed) [5 min]
+    - Agriculture Information Model (Piotr) [5 min]
+    - Soil (Dries Luts) [5 min]
+    - Emissions observations (Steve) [5 min]
+    - Air Quality in Citizen Science [10 min]
       - [WebSub] (Andreas)
       - Data Quality (Joan)
       - STA -> GPkg (Andreas)
-    - Camera-Trap, how deal with ObsProp (Joan)
-    - Mobile sensor data manaagment throuhg Discrete Global Sensor Grid (DGSG) - use case? (Andreas&Joan&Nuria)
-    - Ocean (Chris Little, Features/Coverages/EDR/PubSub)
-    - DISASTER MANAGEMENT Taiwan (FCU, Jimmy) 
-    - GRID for managing observations (DGGS, GeoDataCube) - Alexandar? (Ryan)
-    - WMO (Tom - observational metadata - confirmed)
-    - Defence (Connected Systems for drone management) - (Andreas)
-    - Health: fatique and space/time (Steve) Simulation (Sina/Steve)
+    - Camera-Trap, how deal with ObsProp (Joan) [5 min]
+    - Mobile sensor data manaagment throuhg Discrete Global Sensor Grid (DGSG) - use case? (Andreas&Joan&Nuria) [5 min]
+    - Ocean (Chris Little, Features/Coverages/EDR/PubSub) [5 min]
+    - DISASTER MANAGEMENT Taiwan (FCU, Jimmy) [5 min]
+    - GRID for managing observations (DGGS, GeoDataCube) - Alexandar? (Ryan) [5 min]
+    - WMO (Tom - observational metadata - confirmed) [5 min]
+    - Defence (Connected Systems for drone management) - (Andreas) [5 min]
+    - Health: fatique and space/time (Steve) Simulation (Sina/Steve) [5 min]
     - Outside the Box
-      - Registry-driven normalization of CAP feeds and an agentic AI Procedure mapping them to spatial Features of Interest. ([Nazih Fino](https://agora.ogc.org/u/dfc8bb12))
-      - Scientific Variable Ontology ([SVO](https://scientificvariablesontology.org/)) (Ken Bagstad)
+      - Registry-driven normalization of CAP feeds and an agentic AI Procedure mapping them to spatial Features of Interest. ([Nazih Fino](https://agora.ogc.org/u/dfc8bb12)) [5 min]
+      - Scientific Variable Ontology ([SVO](https://scientificvariablesontology.org/)) (Ken Bagstad) [5 min]
 
 ## WHAT'S NEW (come here to learn the past 2.5 years progress) [60 min]
   - OMS (Kathi/Barbara) [10min]
