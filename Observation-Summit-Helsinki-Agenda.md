@@ -1,6 +1,6 @@
 # Observation Summit
 
-## DEMO, Showcase, Presentation (CELEBRATE) [90 min]
+## CELEBRATE - Demo, Showcase, Presentation [90 min]
   - Introduction - State of the Observations standards [10 min]
     - as a teaser for the next slot
   - DEMOs (use cases driven, technology second) [80 min]
