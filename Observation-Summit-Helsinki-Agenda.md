@@ -41,7 +41,7 @@
 ## FUTURE [60 min]
 - Discussion on where are we going / challenges (to crowd source the set up stage slides. Note: these are not presentations, these are 1 slide to trigger the discussion. Presentations under Demos)
   - Hosting vocabs/ontologies (Kathi)
-    - Observable Property/Procedure [requirements](https://github.com/soilwise-he/soil-observation-data-encodings/tree/main/COMMON#special-relationship-between-observed-property-observing-procedure-and-uom)
+    - Observable Property/Procedure [requirements](https://github.com/soilwise-he/soil-observation-data-encodings/tree/main/COMMON#special-relationship-between-observed-property-observing-procedure-and-uom) (Sirko Schindler)
   - Data Quality (Hylke/Joan)
   - CloudNative (Steve)
   - AI 
