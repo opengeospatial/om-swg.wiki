@@ -13,7 +13,7 @@
       - Data Quality (Joan)
       - STA -> GPkg (Andreas)
     - Camera-Trap, how deal with ObsProp (Joan) [5 min]
-    - Mobile sensor data manaagment throuhg Discrete Global Sensor Grid (DGSG) - use case? (Andreas&Joan&Nuria) [5 min]
+    - Mobile sensor data management through Discrete Global Sensor Grid (DGSG) - use case? (Andreas&Joan&Nuria) [5 min]
     - Ocean (Chris Little, Features/Coverages/EDR/PubSub) [5 min]
     - DISASTER MANAGEMENT Taiwan (FCU, Jimmy) [5 min]
     - GRID for managing observations (DGGS, GeoDataCube) - Alexandar? (Ryan) [5 min]
