@@ -13,7 +13,6 @@
       - Data Quality (Joan)
       - STA -> GPkg (Andreas)
     - Camera-Trap, how deal with ObsProp (Joan) [5 min]
-    - Mobile sensor data management through Discrete Global Sensor Grid (DGSG) - use case? (Andreas&Joan&Nuria) [5 min]
     - Ocean (Chris Little, Features/Coverages/EDR/PubSub) [5 min]
     - DISASTER MANAGEMENT Taiwan (FCU, Jimmy) [5 min]
     - GRID for managing observations (DGGS, GeoDataCube) - Alexandar? (Ryan) [5 min]
@@ -22,7 +21,7 @@
     - Health: fatique and space/time (Steve) Simulation (Sina/Steve) [5 min]
     - Outside the Box
       - Registry-driven normalization of CAP feeds and an agentic AI Procedure mapping them to spatial Features of Interest. ([Nazih Fino](https://agora.ogc.org/u/dfc8bb12)) [5 min]
-      - Scientific Variable Ontology ([SVO](https://scientificvariablesontology.org/)) (Ken Bagstad) [5 min]
+      - Scientific Variable Ontology [ODO-IM](https://github.com/integratedmodelling/odo-im) (Ken Bagstad) [5 min]
 
 ## WHAT'S NEW (come here to learn the past 2.5 years progress) [60 min]
   - OMS (Kathi/Barbara) [10min]
@@ -42,6 +41,8 @@
 - Discussion on where are we going / challenges (to crowd source the set up stage slides. Note: these are not presentations, these are 1 slide to trigger the discussion. Presentations under Demos)
   - Hosting vocabs/ontologies (Kathi)
     - Observable Property/Procedure [requirements](https://github.com/soilwise-he/soil-observation-data-encodings/tree/main/COMMON#special-relationship-between-observed-property-observing-procedure-and-uom) (Sirko Schindler)
+  - Security: Mobile sensor data management through Discrete Global Sensor Grid (DGSG) (Andreas&Joan&Nuria) [5 min]
+
   - Data Quality (Hylke/Joan)
   - CloudNative (Steve)
   - AI 
