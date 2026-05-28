@@ -21,7 +21,7 @@
     - Health: fatique and space/time (Steve) Simulation (Sina/Steve) [5 min]
     - Outside the Box
       - Registry-driven normalization of CAP feeds and an agentic AI Procedure mapping them to spatial Features of Interest. ([Nazih Fino](https://agora.ogc.org/u/dfc8bb12)) [5 min]
-      - Scientific Variable Ontology [ODO-IM](https://github.com/integratedmodelling/odo-im) (Ken Bagstad) [5 min]
+      - Ontology of Descriptions and Observations for Integrated Modelling [ODO-IM](https://github.com/integratedmodelling/odo-im) (Ken Bagstad) [5 min]
 
 ## WHAT'S NEW (come here to learn the past 2.5 years progress) [60 min]
   - OMS (Kathi/Barbara) [10min]
