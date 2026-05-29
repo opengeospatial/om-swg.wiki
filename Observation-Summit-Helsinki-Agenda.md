@@ -34,7 +34,7 @@
   - CovJSON (Chris) [5min]
   - GONAR (Joan/Alba) [5min]
 
-  - how can we working with other SWGs, expand the scope' [10min]
+  - How can we better collaborate with other SWGs, expand the scope' [10min]
   - Roadmap [10min]
   
 ## FUTURE [60 min]
