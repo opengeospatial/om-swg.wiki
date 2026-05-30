@@ -8,7 +8,8 @@
     - Air Quality in Citizen Science [10 min]
       - [WebSub] (Andreas)
       - Data Quality (Joan)
-      - STA -> GPkg (Andreas)    - Agri-sensor (Sara Saeedi confirmed) [5 min]
+      - STA -> GPkg (Andreas)
+    - Agri-sensor (Sara Saeedi confirmed) [5 min]
     - Agriculture Information Model (Piotr) [5 min]
     - Soil (Dries Luts) [5 min]
     - Emissions observations (Steve) [5 min]
