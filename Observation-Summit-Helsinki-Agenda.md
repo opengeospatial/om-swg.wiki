@@ -4,14 +4,15 @@
   - Introduction - State of the Observations standards [10 min]
     - as a teaser for the next slot
   - DEMOs (use cases driven, technology second) [80 min]
-    - Agri-sensor (Sara Saeedi confirmed) [5 min]
-    - Agriculture Information Model (Piotr) [5 min]
-    - Soil (Dries Luts) [5 min]
-    - Emissions observations (Steve) [5 min]
+    - STA Manager on EU Air Quality data [5min] (Hylke)
     - Air Quality in Citizen Science [10 min]
       - [WebSub] (Andreas)
       - Data Quality (Joan)
-      - STA -> GPkg (Andreas)
+      - STA -> GPkg (Andreas)    - Agri-sensor (Sara Saeedi confirmed) [5 min]
+    - Agriculture Information Model (Piotr) [5 min]
+    - Soil (Dries Luts) [5 min]
+    - Emissions observations (Steve) [5 min]
+
     - Camera-Trap, how deal with ObsProp (Joan) [5 min]
     - Ocean (Chris Little, Features/Coverages/EDR/PubSub) [5 min]
     - DISASTER MANAGEMENT Taiwan (FCU, Jimmy) [5 min]
