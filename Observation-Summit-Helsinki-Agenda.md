@@ -45,8 +45,10 @@
   - GDPR compliance: Mobile sensor data management through Discrete Global Sensor Grid (DGSG) (Andreas&Joan&Nuria) [5 min]
   - Data Quality (Hylke/Joan)
   - CloudNative (Steve)
+  - Adding 'observational metadata' to metadata systems: example STAC (Sylvain) [5'] 
   - AI 
     - semantic encodings useful for AI (e.g. SOSA) (Kathi)
+
 
 
 
