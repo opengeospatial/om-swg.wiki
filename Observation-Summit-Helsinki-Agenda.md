@@ -44,13 +44,6 @@
   - Hosting vocabs/ontologies - Observable Property/Procedure [requirements](https://github.com/soilwise-he/soil-observation-data-encodings/tree/main/COMMON#special-relationship-between-observed-property-observing-procedure-and-uom) (Kathi)
   - GDPR compliance: Mobile sensor data management through Discrete Global Sensor Grid (DGSG) (Andreas&Joan&Nuria) [5 min]
   - Data Quality (Hylke/Joan)
-  - CloudNative (Steve)
   - Adding 'observational metadata' to metadata systems: example STAC (Sylvain) [5'] 
-  - AI 
-    - semantic encodings useful for AI (e.g. SOSA) (Kathi)
-
-
-
-
- 
-  GDDS?
+  - AI job not already done ?
+    - semantic encodings useful for AI (e.g. SOSA) isn't that sufficient ? (Kathi)
