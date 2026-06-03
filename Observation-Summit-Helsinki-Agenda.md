@@ -27,9 +27,10 @@
 
 ## WHAT'S NEW (come here to learn the past 2.5 years progress) [60 min]
   - OMS (Kathi/Barbara) [10min]
-    - I-ADOPT - Observable Properties
+    - Observation and Sampling of a Smiley Face
     - OMS Logical
     - SOSA
+    - I-ADOPT - Observable Properties
   - TSML / WaterML (Kathi/Sylvain) [5min]
   - EmissionML (Steve) [5min]
   - STA 2.0 (Hylke) [10min]
