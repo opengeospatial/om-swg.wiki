@@ -1,4 +1,5 @@
 # Observation Summit
+Note : presentation are being uploaded be patient :)
 
 ## CELEBRATE - Demo, Showcase, Presentation [90 min]
   - Introduction - State of the Observations standards [10 min]
